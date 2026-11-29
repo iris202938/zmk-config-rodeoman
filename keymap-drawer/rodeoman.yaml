@@ -903,7 +903,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '22':
-  - '&sys_reset'
+  - '&clear_mods'
   - '&bootloader'
   - INT3
   - INT6
@@ -1006,6 +1006,9 @@ combos:
   l: ['7', '8']
 - p: [18, 19]
   k: ''''
+  l: ['0', '2', '4']
+- p: [8, 9]
+  k: '-'
   l: ['0', '2', '4']
 - p: [18, 29]
   k: '&file_f'
@@ -1265,6 +1268,33 @@ combos:
 - p: [36, 25, 19]
   k: '&k_tab_minus_10'
   l: ['20']
+- p: [2, 12]
+  k: '&ctrl_f_e'
+  l: ['8']
+- p: [1, 11]
+  k: '&ctrl_f_s'
+  l: ['8']
+- p: [30, 34]
+  k: '&z_blue'
+  l: ['8']
+- p: [30, 3]
+  k: '&z_red'
+  l: ['8']
+- p: [30, 14]
+  k: '&z_green'
+  l: ['8']
+- p: [30, 18]
+  k: '&z_light_blue'
+  l: ['8']
+- p: [30, 5]
+  k: '&z_yellow'
+  l: ['8']
+- p: [30, 1]
+  k: '&z_white'
+  l: ['8']
+- p: [13, 23]
+  k: '&macro_unzip'
+  l: ['13', '14']
 - p: [10, 33]
   k: '&macro_JPQMARKL'
   l: ['9']
