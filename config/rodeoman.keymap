@@ -1,4 +1,4 @@
-#include <behaviors.dtsi>
+﻿#include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/outputs.h>
@@ -7193,6 +7193,7 @@
             bindings
                 = <&macro_tap &kp K_APP>
                 , <&macro_tap &kp LALT>
+                , <&macro_wait_time 80>
                 , <&macro_tap &kp T>
                 , <&macro_tap &kp N2>
                 ;
