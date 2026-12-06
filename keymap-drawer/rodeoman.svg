@@ -6269,8 +6269,10 @@ path.combo {
 <text x="308" y="84" class="combo tap"><tspan style="font-size: 64%">&amp;win_shift…</tspan></text>
 </g>
 <g class="combo combopos-8">
-<rect rx="6" ry="6" x="182" y="99" width="28" height="26" class="combo"/>
-<text x="196" y="112" class="combo tap"><tspan style="font-size: 64%">&amp;macro_unz…</tspan></text>
+<path d="M308,140 l-93,0" class="combo"/>
+<path d="M308,140 l93,0" class="combo"/>
+<rect rx="6" ry="6" x="294" y="127" width="28" height="26" class="combo"/>
+<text x="308" y="140" class="combo tap"><tspan style="font-size: 64%">&amp;macro_unz…</tspan></text>
 </g>
 </g>
 </g>
@@ -6504,8 +6506,10 @@ path.combo {
 <text x="308" y="84" class="combo tap"><tspan style="font-size: 64%">&amp;win_shift…</tspan></text>
 </g>
 <g class="combo combopos-8">
-<rect rx="6" ry="6" x="182" y="99" width="28" height="26" class="combo"/>
-<text x="196" y="112" class="combo tap"><tspan style="font-size: 64%">&amp;macro_unz…</tspan></text>
+<path d="M308,140 l-93,0" class="combo"/>
+<path d="M308,140 l93,0" class="combo"/>
+<rect rx="6" ry="6" x="294" y="127" width="28" height="26" class="combo"/>
+<text x="308" y="140" class="combo tap"><tspan style="font-size: 64%">&amp;macro_unz…</tspan></text>
 </g>
 </g>
 </g>
