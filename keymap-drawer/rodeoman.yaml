@@ -514,8 +514,8 @@ layers:
   - '&nx_pg'
   - '&file_f'
   - '&bt0_lQWE'
-  - '&bt1_lNICL'
-  - '&bt2_lNICL'
+  - '&bt1_lLIN'
+  - '&bt2_lLIN'
   - APP
   - Sft+LEFT
   - Sft+DOWN
@@ -555,8 +555,8 @@ layers:
   - '&nx_pg'
   - '&file_f'
   - '&bt0_lQWE'
-  - '&bt1_lNICL'
-  - '&bt2_lNICL'
+  - '&bt1_lLIN'
+  - '&bt2_lLIN'
   - APP
   - Sft+LEFT
   - Sft+DOWN
@@ -596,8 +596,8 @@ layers:
   - '&nx_pg'
   - '&file_f'
   - '&bt0_lQWE'
-  - '&bt1_lNICL'
-  - '&bt2_lNICL'
+  - '&bt1_lLIN'
+  - '&bt2_lLIN'
   - APP
   - Sft+LEFT
   - Sft+DOWN
