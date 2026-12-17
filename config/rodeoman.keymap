@@ -27,7 +27,8 @@
 #define NUML 19
 #define NUMW 20
 #define WINS 21
-#define BLE 22
+#define AML 22
+#define BLE 23
 
 &mt {
     flavor = "hold-preferred";
@@ -7483,6 +7484,16 @@
             &kp A           &kp S           &kp D           &kp F           &kp G           &kp H           &kp J           &kp K           &kp L           &kp SEMI
             &kp Z           &kp X           &kp C           &kp V           &kp B           &kp N           &kp M           &kp COMMA       &kp DOT         &kp SLASH
             &trans          &trans          &kp LSHFT       &kp SPACE       &kp TAB         &kp ENTER	    &kp INT4        &kp RCTRL       &trans          &trans
+            >;
+        };
+
+        AML {
+            bindings = <
+        // +---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------+---------------
+            &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans
+            &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans
+            &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans          &trans
+            &trans          &trans          &trans          &trans          &trans          &trans          &trans          &mkp MB1        &mkp MB2        &mkp MB3
             >;
         };
 
