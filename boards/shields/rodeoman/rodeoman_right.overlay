@@ -4,6 +4,31 @@
 #include <scroll-snap.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
 
+#define QWE 0
+#define NIC 1
+#define LIN 2
+#define NICL 3
+#define CAD 4
+#define WIN 5
+#define LWR 6
+#define LWRL 7
+#define LWRW 8
+#define RSE 9
+#define RSEL 10
+#define RSEW 11
+#define ADJ 12
+#define ADJL 13
+#define ADJW 14
+#define MOV 15
+#define MOVL 16
+#define MOVW 17
+#define NUM 18
+#define NUML 19
+#define NUMW 20
+#define WINS 21
+#define AML 22
+#define BLE 23
+
 &default_transform {
     col-offset = <5>;
 };
