@@ -369,3 +369,16 @@
         status = "okay";
     };
 };
+
+&zip_temp_layer {
+    excluded-positions = <
+        19 // RCTRL
+        23 // MB1
+        25 // MB1
+        27 // MB2
+        28 // MB3
+        29 // &mt_s LALT SLASH
+        33 // LCTRL SPACE
+        36 // RSHFT
+    >;
+};
