@@ -1,12 +1,12 @@
 #include "rodeoman.dtsi"
 #include <input/processors.dtsi>
 #include <dt-bindings/zmk/input_transform.h>
+#include "rodeoman_trackball_layers.dtsi"
 
 
 &trackball_input_listener_0 {
     status = "okay";
     device = <&trackball>;
-    input-processors = <&zip_xy_scaler 8 1>;
 };
 
 &trackball_input_listener_1 {
