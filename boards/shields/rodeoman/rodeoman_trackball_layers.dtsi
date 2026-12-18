@@ -29,9 +29,9 @@
 #define BLE 23
 
 #define TB_ROTATED <&sensor_rotation>, <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT)>
-#define TB_MOUSE_30 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 30 100>
-#define TB_MOUSE_25 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 25 100>
-#define TB_MOUSE_12 TB_ROTATED, <&zip_xy_scaler 12 100>
+#define TB_MOUSE_130 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 130 100>
+#define TB_MOUSE_125 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 125 100>
+#define TB_MOUSE_80 TB_ROTATED, <&zip_xy_scaler 80 100>
 #define TB_SCROLL TB_ROTATED, <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>, \
                   <&zip_xy_scaler 1 120>, <&zip_xy_to_scroll_mapper>, \
                   <&zip_scroll_snap>, <&zip_xy_scaler 0 1>
@@ -103,7 +103,7 @@
 
     l_wins {
         layers = <WINS>;
-        input-processors = TB_MOUSE_25;
+        input-processors = TB_MOUSE_125;
     };
 
     l_numw {
@@ -167,12 +167,12 @@
 
     l_adjl {
         layers = <ADJL>;
-        input-processors = TB_MOUSE_30;
+        input-processors = TB_MOUSE_130;
     };
 
     l_adj {
         layers = <ADJ>;
-        input-processors = TB_MOUSE_30;
+        input-processors = TB_MOUSE_130;
     };
 
     l_rsew {
@@ -192,17 +192,17 @@
 
     l_lwrw {
         layers = <LWRW>;
-        input-processors = TB_MOUSE_12;
+        input-processors = TB_MOUSE_80;
     };
 
     l_lwrl {
         layers = <LWRL>;
-        input-processors = TB_MOUSE_12;
+        input-processors = TB_MOUSE_80;
     };
 
     l_lwr {
         layers = <LWR>;
-        input-processors = TB_MOUSE_12;
+        input-processors = TB_MOUSE_80;
     };
 
     l_win {
@@ -218,7 +218,7 @@
 
     l_cad {
         layers = <CAD>;
-        input-processors = TB_MOUSE_25;
+        input-processors = TB_MOUSE_125;
     };
 
     l_nicl {
@@ -234,7 +234,7 @@
 
     l_lin {
         layers = <LIN>;
-        input-processors = TB_MOUSE_25;
+        input-processors = TB_MOUSE_125;
     };
 
     l_nic {
@@ -250,7 +250,7 @@
 
     l_qwe {
         layers = <QWE>;
-        input-processors = TB_MOUSE_30;
+        input-processors = TB_MOUSE_130;
     };
 };
 
@@ -262,7 +262,7 @@
         27
         28
         29
-        31
-        34
+        33
+        36
     >;
 };
