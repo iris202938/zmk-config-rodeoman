@@ -34,7 +34,7 @@
 #define TB_MOUSE_80 TB_ROTATED, <&zip_xy_scaler 800 100>
 #define TB_SCROLL TB_ROTATED, <&zip_xy_scaler 1 120>, <&zip_xy_to_scroll_mapper>, \
                   <&zip_scroll_snap>, <&zip_xy_scaler 0 1>
-#define TB_KEYBIND_50 TB_ROTATED, <&zip_xy_scaler 50 100>, <&xy_to_keys>
+#define TB_KEYBIND_50 TB_ROTATED, <&zip_xy_scaler 100 100>, <&xy_to_keys>
 #define TB_KEYBIND_100 TB_ROTATED, <&zip_xy_scaler 100 100>, <&xy_to_keys>
 #define TB_KEYBIND_100_SLOW TB_ROTATED, <&zip_xy_scaler 100 100>, <&xy_to_keys1>
 
@@ -50,9 +50,9 @@
             compatible = "zmk,input-processor-keybind";
             #input-processor-cells = <0>;
             bindings = <&kp RIGHT>, <&kp LEFT>, <&kp UP>, <&kp DOWN>;
-            threshold = <2>;
+            threshold = <1>;
             mode = <1>;
-            tick = <40>;
+            tick = <20>;
             wait-ms = <0>;
             tap-ms = <50>;
         };
@@ -61,10 +61,10 @@
             compatible = "zmk,input-processor-keybind";
             #input-processor-cells = <0>;
             bindings = <&kp RIGHT>, <&kp LEFT>, <&kp UP>, <&kp DOWN>;
-            threshold = <2>;
+            threshold = <1>;
             mode = <1>;
-            tick = <100>;
-            wait-ms = <50>;
+            tick = <50>;
+            wait-ms = <25>;
             tap-ms = <50>;
         };
 
