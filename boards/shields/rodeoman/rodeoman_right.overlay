@@ -1,6 +1,4 @@
 #include "rodeoman.dtsi"
-#include <input/processors.dtsi>
-#include <dt-bindings/zmk/input_transform.h>
 
 &default_transform {
     col-offset = <5>;
@@ -8,9 +6,6 @@
 
 &trackball_split {
     device = <&trackball>;
-    input-processors = <&zip_xy_to_scroll_mapper>
-                     , <&zip_scroll_transform (INPUT_TRANSFORM_Y_INVERT)>
-                     ;
 };
 
 &xiao_i2c {

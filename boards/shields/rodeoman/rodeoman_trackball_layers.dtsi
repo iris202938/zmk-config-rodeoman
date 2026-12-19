@@ -31,6 +31,7 @@
 #define TB_ROTATED <&sensor_rotation>, <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>
 #define TB_MOUSE_130 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1300 100>
 #define TB_MOUSE_125 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1250 100>
+#define TB_MOUSE_100 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1000 100>
 #define TB_MOUSE_80 TB_ROTATED, <&zip_xy_scaler 800 100>
 #define TB_SCROLL TB_ROTATED, <&zip_xy_scaler 1 120>, <&zip_xy_to_scroll_mapper>, \
                   <&zip_scroll_snap>, <&zip_xy_scaler 0 1>
@@ -250,6 +251,41 @@
     l_qwe {
         layers = <QWE>;
         input-processors = TB_MOUSE_130;
+    };
+};
+
+&trackball_input_listener_1 {
+    status = "okay";
+
+    l_right_mouse {
+        layers = <QWE LIN CAD AML>;
+        input-processors = TB_MOUSE_100;
+    };
+
+    l_right_keys {
+        layers = <NIC NICL WIN NUM NUML NUMW>;
+        input-processors = TB_KEYBIND_100_SLOW;
+        process-next;
+    };
+
+    l_right_keys_prevent {
+        layers = <NIC NICL WIN NUM NUML NUMW>;
+        input-processors = <&zip_xy_scaler 0 1>;
+    };
+
+    l_right_slow {
+        layers = <LWR LWRL LWRW>;
+        input-processors = TB_MOUSE_80;
+    };
+
+    l_right_scroll {
+        layers = <RSE RSEL RSEW>;
+        input-processors = TB_SCROLL;
+    };
+
+    l_right_default_mouse {
+        layers = <ADJ ADJL ADJW MOV MOVL MOVW WINS BLE>;
+        input-processors = TB_MOUSE_100;
     };
 };
 
