@@ -32,7 +32,7 @@
 #define TB_MOUSE_125 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1250 100>
 #define TB_MOUSE_100 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1000 100>
 #define TB_MOUSE_80 <&zip_xy_scaler 800 100>
-#define TB_SCROLL <&zip_xy_scaler 60 120>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, \
+#define TB_SCROLL <&zip_xy_scaler 32 120>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, \
                   <&zip_xy_to_scroll_mapper>, \
                   <&zip_scroll_snap>, <&zip_xy_scaler 0 1>
 #define TB_KEYBIND_50 <&zip_xy_scaler 800 100>, <&xy_to_keys>
