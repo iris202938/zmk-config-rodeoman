@@ -28,7 +28,7 @@
 #define AML 22
 #define BLE 23
 
-#define TB_ROTATED <&sensor_rotation>, <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>
+#define TB_ROTATED <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_Y_INVERT)>
 #define TB_MOUSE_130 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1300 100>
 #define TB_MOUSE_125 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1250 100>
 #define TB_MOUSE_100 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1000 100>
@@ -41,12 +41,6 @@
 
 / {
     input_processors {
-        sensor_rotation: sensor_rotation {
-            compatible = "zmk,input-processor-sensor-rotation";
-            #input-processor-cells = <0>;
-            rotation-angle = <90>;
-        };
-
         xy_to_keys: xy_to_keys {
             compatible = "zmk,input-processor-keybind";
             #input-processor-cells = <0>;
