@@ -1,6 +1,4 @@
-#define RODEOMAN_RIGHT_TRACKBALL
 #include "rodeoman.dtsi"
-#include "rodeoman_trackball_layers.dtsi"
 
 &default_transform {
     col-offset = <5>;

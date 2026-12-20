@@ -76,7 +76,6 @@
     };
 };
 
-#ifndef RODEOMAN_RIGHT_TRACKBALL
 &trackball_input_listener_0 {
     status = "okay";
     device = <&trackball>;
@@ -248,16 +247,9 @@
         input-processors = TB_MOUSE_130;
     };
 };
-#endif
 
-#ifdef RODEOMAN_RIGHT_TRACKBALL
-&trackball_input_listener_0 {
-    status = "okay";
-    device = <&trackball>;
-#else
 &trackball_input_listener_1 {
     status = "okay";
-#endif
 
     l_right_mouse {
         layers = <QWE LIN CAD AML>;
