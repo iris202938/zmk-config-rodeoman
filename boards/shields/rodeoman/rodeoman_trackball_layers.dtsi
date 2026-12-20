@@ -248,11 +248,6 @@
 &trackball_input_listener_1 {
     status = "okay";
 
-    l_right_mouse {
-        layers = <QWE LIN CAD AML>;
-        input-processors = TB_MOUSE_100;
-    };
-
     l_right_keys {
         layers = <NIC NICL WIN NUM NUML NUMW>;
         input-processors = TB_KEYBIND_100_SLOW;
@@ -276,6 +271,11 @@
 
     l_right_default_mouse {
         layers = <ADJ ADJL ADJW MOV MOVL MOVW WINS BLE>;
+        input-processors = TB_MOUSE_100;
+    };
+
+    l_right_mouse {
+        layers = <QWE LIN CAD AML>;
         input-processors = TB_MOUSE_100;
     };
 };
