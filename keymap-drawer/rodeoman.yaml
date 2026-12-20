@@ -631,7 +631,7 @@ layers:
   - '&mmv MOVE_DOWN'
   - '&mmv MOVE_RIGHT'
   - '&msc SCRL_DOWN'
-  - {t: BSPC, h: '22'}
+  - {t: BSPC, h: '23'}
   - LEFT
   - DOWN
   - RIGHT
@@ -672,7 +672,7 @@ layers:
   - '&mmv MOVE_DOWN'
   - '&mmv MOVE_RIGHT'
   - '&msc SCRL_DOWN'
-  - {t: BSPC, h: '22'}
+  - {t: BSPC, h: '23'}
   - LEFT
   - DOWN
   - RIGHT
@@ -713,7 +713,7 @@ layers:
   - '&mmv MOVE_DOWN'
   - '&mmv MOVE_RIGHT'
   - '&msc SCRL_DOWN'
-  - {t: BSPC, h: '22'}
+  - {t: BSPC, h: '23'}
   - LEFT
   - DOWN
   - RIGHT
@@ -753,7 +753,7 @@ layers:
   - LEFT
   - DOWN
   - RIGHT
-  - {t: DEL, h: '22'}
+  - {t: DEL, h: '23'}
   - BSPC
   - KP 4
   - KP 5
@@ -794,7 +794,7 @@ layers:
   - LEFT
   - DOWN
   - RIGHT
-  - {t: DEL, h: '22'}
+  - {t: DEL, h: '23'}
   - BSPC
   - KP 4
   - KP 5
@@ -835,7 +835,7 @@ layers:
   - LEFT
   - DOWN
   - RIGHT
-  - {t: DEL, h: '22'}
+  - {t: DEL, h: '23'}
   - BSPC
   - KP 4
   - KP 5
@@ -903,6 +903,47 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '22':
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RCTRL
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&mkp MB1'
+  - {t: ▽, type: trans}
+  - '&mkp MB1'
+  - {t: ▽, type: trans}
+  - '&mkp MB3'
+  - '&mkp MB2'
+  - {t: /, h: LALT}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: SPACE, h: LCTRL}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - RSHFT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  '23':
   - '&clear_mods'
   - '&bootloader'
   - INT3
