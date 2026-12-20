@@ -1,16 +1,9 @@
+#define RODEOMAN_RIGHT_TRACKBALL
 #include "rodeoman.dtsi"
 #include "rodeoman_trackball_layers.dtsi"
 
 &default_transform {
     col-offset = <5>;
-};
-
-&trackball_input_listener_0 {
-    status = "disabled";
-};
-
-&trackball_input_listener_1 {
-    status = "okay";
 };
 
 &trackball_split {
