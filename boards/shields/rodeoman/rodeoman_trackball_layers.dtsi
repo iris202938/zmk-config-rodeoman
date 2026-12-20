@@ -1,7 +1,6 @@
 #include <input/processors.dtsi>
 #include <input/processors/zmk-input-processor-keybind.dtsi>
 #include <scroll-snap.dtsi>
-#include <dt-bindings/zmk/input_transform.h>
 
 #define QWE 0
 #define NIC 1
@@ -28,16 +27,15 @@
 #define AML 22
 #define BLE 23
 
-#define TB_ROTATED <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>
-#define TB_MOUSE_130 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1300 100>
-#define TB_MOUSE_125 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1250 100>
-#define TB_MOUSE_100 TB_ROTATED, <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1000 100>
-#define TB_MOUSE_80 TB_ROTATED, <&zip_xy_scaler 800 100>
-#define TB_SCROLL TB_ROTATED, <&zip_xy_scaler 1 120>, <&zip_xy_to_scroll_mapper>, \
+#define TB_MOUSE_130 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1300 100>
+#define TB_MOUSE_125 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1250 100>
+#define TB_MOUSE_100 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1000 100>
+#define TB_MOUSE_80 <&zip_xy_scaler 800 100>
+#define TB_SCROLL <&zip_xy_scaler 1 120>, <&zip_xy_to_scroll_mapper>, \
                   <&zip_scroll_snap>, <&zip_xy_scaler 0 1>
-#define TB_KEYBIND_50 TB_ROTATED, <&zip_xy_scaler 100 100>, <&xy_to_keys>
-#define TB_KEYBIND_100 TB_ROTATED, <&zip_xy_scaler 100 100>, <&xy_to_keys>
-#define TB_KEYBIND_100_SLOW TB_ROTATED, <&zip_xy_scaler 100 100>, <&xy_to_keys1>
+#define TB_KEYBIND_50 <&zip_xy_scaler 100 100>, <&xy_to_keys>
+#define TB_KEYBIND_100 <&zip_xy_scaler 100 100>, <&xy_to_keys>
+#define TB_KEYBIND_100_SLOW <&zip_xy_scaler 100 100>, <&xy_to_keys1>
 
 / {
     input_processors {
@@ -83,7 +81,6 @@
     l_ble {
         layers = <BLE>;
         input-processors =
-            TB_ROTATED,
             <&zip_xy_scaler 50 100>,
             <&zip_scroll_snap>,
             <&zip_keybind_keys_file>;
