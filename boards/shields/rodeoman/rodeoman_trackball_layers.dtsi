@@ -250,6 +250,11 @@
 &trackball_input_listener_1 {
     status = "okay";
 
+    l_right_scroll {
+        layers = <RSE RSEL RSEW>;
+        input-processors = TB_SCROLL;
+    };
+
     l_right_keys {
         layers = <NIC NICL WIN NUM NUML NUMW>;
         input-processors = TB_KEYBIND_100_SLOW;
@@ -264,11 +269,6 @@
     l_right_slow {
         layers = <LWR LWRL LWRW>;
         input-processors = TB_MOUSE_80;
-    };
-
-    l_right_scroll {
-        layers = <RSE RSEL RSEW>;
-        input-processors = TB_SCROLL;
     };
 
     l_right_default_mouse {
