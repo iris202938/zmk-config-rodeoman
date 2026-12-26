@@ -30,9 +30,9 @@
 
 #define TB_MOUSE_130 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1300 100>
 #define TB_MOUSE_125 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1250 100>
-#define TB_MOUSE_100 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 1000 100>
-#define TB_MOUSE_80 <&zip_xy_scaler 800 100>
-#define TB_SCROLL <&zip_xy_scaler 16 120>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, \
+#define TB_MOUSE_60 <&zip_temp_layer AML 100000>, <&zip_xy_scaler 600 100>
+#define TB_MOUSE_30 <&zip_xy_scaler 300 100>
+#define TB_SCROLL <&zip_xy_scaler 32 120>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, \
                   <&zip_xy_to_scroll_mapper>, \
                   <&zip_scroll_snap>, <&zip_xy_scaler 0 1>
 #define TB_KEYBIND_50 <&zip_xy_scaler 800 100>, <&xy_to_keys>
@@ -185,28 +185,22 @@
 
     l_lwrw {
         layers = <LWRW>;
-        input-processors = TB_MOUSE_80;
+        input-processors = TB_MOUSE_30;
     };
 
     l_lwrl {
         layers = <LWRL>;
-        input-processors = TB_MOUSE_80;
+        input-processors = TB_MOUSE_30;
     };
 
     l_lwr {
         layers = <LWR>;
-        input-processors = TB_MOUSE_80;
+        input-processors = TB_MOUSE_30;
     };
 
     l_win {
         layers = <WIN>;
-        input-processors = TB_KEYBIND_100_SLOW;
-        process-next;
-    };
-
-    l_win_prevent {
-        layers = <WIN>;
-        input-processors = <&zip_xy_scaler 0 1>;
+        input-processors = TB_MOUSE_60;
     };
 
     l_cad {
@@ -216,13 +210,7 @@
 
     l_nicl {
         layers = <NICL>;
-        input-processors = TB_KEYBIND_100_SLOW;
-        process-next;
-    };
-
-    l_nicl_prevent {
-        layers = <NICL>;
-        input-processors = <&zip_xy_scaler 0 1>;
+        input-processors = TB_MOUSE_60;
     };
 
     l_lin {
@@ -232,13 +220,7 @@
 
     l_nic {
         layers = <NIC>;
-        input-processors = TB_KEYBIND_100_SLOW;
-        process-next;
-    };
-
-    l_nic_prevent {
-        layers = <NIC>;
-        input-processors = <&zip_xy_scaler 0 1>;
+        input-processors = TB_MOUSE_60;
     };
 
     l_qwe {
@@ -250,41 +232,159 @@
 &trackball_input_listener_1 {
     status = "okay";
 
-    l_right_keys {
-        layers = <NIC NICL WIN NUM NUML NUMW>;
-        input-processors = TB_KEYBIND_100_SLOW;
+    r_ble {
+        layers = <BLE>;
+        input-processors =
+            <&zip_xy_scaler 50 100>,
+            <&zip_scroll_snap>,
+            <&zip_keybind_keys_file>;
         process-next;
     };
 
-    l_right_keys_prevent {
-        layers = <NIC NICL WIN NUM NUML NUMW>;
+    r_ble_prevent {
+        layers = <BLE>;
         input-processors = <&zip_xy_scaler 0 1>;
     };
 
-    l_right_slow {
-        layers = <LWR LWRL LWRW>;
-        input-processors = TB_MOUSE_80;
+    r_wins {
+        layers = <WINS>;
+        input-processors = TB_MOUSE_125;
     };
 
-    l_right_scroll {
-        layers = <RSE RSEL RSEW>;
+    r_numw {
+        layers = <NUMW>;
         input-processors = TB_SCROLL;
     };
 
-    l_right_default_mouse {
-        layers = <ADJ ADJL ADJW MOV MOVL MOVW WINS BLE>;
-        input-processors = TB_MOUSE_100;
+    r_numl {
+        layers = <NUML>;
+        input-processors = TB_SCROLL;
     };
 
-    l_right_mouse {
-        layers = <QWE LIN CAD AML>;
-        input-processors = TB_MOUSE_100;
+    r_num {
+        layers = <NUM>;
+        input-processors = TB_SCROLL;
+    };
+
+    r_movw {
+        layers = <MOVW>;
+        input-processors = TB_KEYBIND_50;
+        process-next;
+    };
+
+    r_movw_prevent {
+        layers = <MOVW>;
+        input-processors = <&zip_xy_scaler 0 1>;
+    };
+
+    r_movl {
+        layers = <MOVL>;
+        input-processors = TB_KEYBIND_50;
+        process-next;
+    };
+
+    r_movl_prevent {
+        layers = <MOVL>;
+        input-processors = <&zip_xy_scaler 0 1>;
+    };
+
+    r_mov {
+        layers = <MOV>;
+        input-processors = TB_KEYBIND_50;
+        process-next;
+    };
+
+    r_mov_prevent {
+        layers = <MOV>;
+        input-processors = <&zip_xy_scaler 0 1>;
+    };
+
+    r_adjw {
+        layers = <ADJW>;
+        input-processors = TB_KEYBIND_100;
+        process-next;
+    };
+
+    r_adjw_prevent {
+        layers = <ADJW>;
+        input-processors = <&zip_xy_scaler 0 1>;
+    };
+
+    r_adjl {
+        layers = <ADJL>;
+        input-processors = TB_MOUSE_130;
+    };
+
+    r_adj {
+        layers = <ADJ>;
+        input-processors = TB_MOUSE_130;
+    };
+
+    r_rsew {
+        layers = <RSEW>;
+        input-processors = TB_SCROLL;
+    };
+
+    r_rsel {
+        layers = <RSEL>;
+        input-processors = TB_SCROLL;
+    };
+
+    r_rse {
+        layers = <RSE>;
+        input-processors = TB_SCROLL;
+    };
+
+    r_lwrw {
+        layers = <LWRW>;
+        input-processors = TB_MOUSE_30;
+    };
+
+    r_lwrl {
+        layers = <LWRL>;
+        input-processors = TB_MOUSE_30;
+    };
+
+    r_lwr {
+        layers = <LWR>;
+        input-processors = TB_MOUSE_30;
+    };
+
+    r_win {
+        layers = <WIN>;
+        input-processors = TB_MOUSE_60;
+    };
+
+    r_cad {
+        layers = <CAD>;
+        input-processors = TB_MOUSE_125;
+    };
+
+    r_nicl {
+        layers = <NICL>;
+        input-processors = TB_MOUSE_60;
+    };
+
+    r_lin {
+        layers = <LIN>;
+        input-processors = TB_MOUSE_125;
+    };
+
+    r_nic {
+        layers = <NIC>;
+        input-processors = TB_MOUSE_60;
+    };
+
+    r_qwe {
+        layers = <QWE>;
+        input-processors = TB_MOUSE_130;
     };
 };
 
 &zip_temp_layer {
     excluded-positions = <
         19
+        21
         23
         25
         27

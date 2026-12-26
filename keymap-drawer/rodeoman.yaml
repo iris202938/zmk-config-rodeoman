@@ -514,8 +514,8 @@ layers:
   - '&nx_pg'
   - '&file_f'
   - '&bt0_lQWE'
-  - '&bt1_lLIN'
-  - '&bt2_lLIN'
+  - '&bt1_lNICL'
+  - '&bt2_lNICL'
   - APP
   - Sft+LEFT
   - Sft+DOWN
@@ -523,15 +523,15 @@ layers:
   - Sft+Alt+LEFT
   - Sft+Alt+RIGHT
   - {t: '&S_G_RIGHT', h: LGUI}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&tog_ls'
+  - '&tog_ls_on'
   - {t: '0', h: toggle}
   - '&sk_alt'
   - {type: held}
   - {type: held}
   - '&sk_gui'
   - {t: '4', h: toggle}
-  - {t: ▽, type: trans}
+  - '&tog_ls_off'
   - {t: ▽, type: trans}
   '13':
   - {t: F11, h: LSHFT}
@@ -555,8 +555,8 @@ layers:
   - '&nx_pg'
   - '&file_f'
   - '&bt0_lQWE'
-  - '&bt1_lLIN'
-  - '&bt2_lLIN'
+  - '&bt1_lNICL'
+  - '&bt2_lNICL'
   - APP
   - Sft+LEFT
   - Sft+DOWN
@@ -564,15 +564,15 @@ layers:
   - Sft+Ctl+LEFT
   - Sft+Ctl+RIGHT
   - {t: '&S_END', h: LALT}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&tog_ls'
+  - '&tog_ls_on'
   - {t: '0', h: toggle}
   - '&sk_gui'
   - {type: held}
   - {type: held}
   - '&sk_alt'
   - {t: '4', h: toggle}
-  - {t: ▽, type: trans}
+  - '&tog_ls_off'
   - {t: ▽, type: trans}
   '14':
   - {t: F11, h: LSHFT}
@@ -596,8 +596,8 @@ layers:
   - '&nx_pg'
   - '&file_f'
   - '&bt0_lQWE'
-  - '&bt1_lLIN'
-  - '&bt2_lLIN'
+  - '&bt1_lNICL'
+  - '&bt2_lNICL'
   - APP
   - Sft+LEFT
   - Sft+DOWN
@@ -605,15 +605,15 @@ layers:
   - Sft+Ctl+LEFT
   - Sft+Ctl+RIGHT
   - {t: '&S_END', h: LALT}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&tog_ls'
+  - '&tog_ls_on'
   - {t: '0', h: toggle}
   - '&sk_gui'
   - {type: held}
   - {type: held}
   - '&sk_alt'
   - {t: '4', h: toggle}
-  - {t: ▽, type: trans}
+  - '&tog_ls_off'
   - {t: ▽, type: trans}
   '15':
   - Sft+Ctl+TAB
@@ -924,9 +924,9 @@ layers:
   - {t: ▽, type: trans}
   - RCTRL
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - '&mkp MB1'
+  - {t: ▽, type: trans}
+  - '&mkp MB2'
   - {t: ▽, type: trans}
   - '&mkp MB1'
   - {t: ▽, type: trans}
