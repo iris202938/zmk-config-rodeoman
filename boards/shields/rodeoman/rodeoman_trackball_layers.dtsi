@@ -420,6 +420,7 @@
 &zip_temp_layer {
     excluded-positions = <
         19
+        21
         23
         25
         27
