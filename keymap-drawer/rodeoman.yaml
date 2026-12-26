@@ -523,15 +523,15 @@ layers:
   - Sft+Alt+LEFT
   - Sft+Alt+RIGHT
   - {t: '&S_G_RIGHT', h: LGUI}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&tog_ls'
+  - '&tog_ls_on'
   - {t: '0', h: toggle}
   - '&sk_alt'
   - {type: held}
   - {type: held}
   - '&sk_gui'
   - {t: '4', h: toggle}
-  - {t: ▽, type: trans}
+  - '&tog_ls_off'
   - {t: ▽, type: trans}
   '13':
   - {t: F11, h: LSHFT}
@@ -564,15 +564,15 @@ layers:
   - Sft+Ctl+LEFT
   - Sft+Ctl+RIGHT
   - {t: '&S_END', h: LALT}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&tog_ls'
+  - '&tog_ls_on'
   - {t: '0', h: toggle}
   - '&sk_gui'
   - {type: held}
   - {type: held}
   - '&sk_alt'
   - {t: '4', h: toggle}
-  - {t: ▽, type: trans}
+  - '&tog_ls_off'
   - {t: ▽, type: trans}
   '14':
   - {t: F11, h: LSHFT}
@@ -605,15 +605,15 @@ layers:
   - Sft+Ctl+LEFT
   - Sft+Ctl+RIGHT
   - {t: '&S_END', h: LALT}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&tog_ls'
+  - '&tog_ls_on'
   - {t: '0', h: toggle}
   - '&sk_gui'
   - {type: held}
   - {type: held}
   - '&sk_alt'
   - {t: '4', h: toggle}
-  - {t: ▽, type: trans}
+  - '&tog_ls_off'
   - {t: ▽, type: trans}
   '15':
   - Sft+Ctl+TAB
