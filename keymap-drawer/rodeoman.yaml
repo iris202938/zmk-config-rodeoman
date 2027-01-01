@@ -379,7 +379,7 @@ layers:
   - F7
   - F8
   - F9
-  - {t: F10, h: RSHFT}
+  - {t: F10, h: LSHFT}
   - '&macro_JPN1'
   - '&macro_JPN2'
   - '&macro_JPN3'
@@ -407,7 +407,7 @@ layers:
   - {t: '&t_lang2', h: '12'}
   - {type: held}
   - '&sk_ctrl'
-  - RSHFT
+  - LSHFT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '10':
@@ -420,7 +420,7 @@ layers:
   - F7
   - F8
   - F9
-  - {t: F10, h: RSHFT}
+  - {t: F10, h: LSHFT}
   - {t: '1', h: LCTRL}
   - '2'
   - '3'
@@ -448,7 +448,7 @@ layers:
   - {t: '&t_int5', h: '13'}
   - {type: held}
   - '&sk_ctrl'
-  - RSHFT
+  - LSHFT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '11':
@@ -461,7 +461,7 @@ layers:
   - F7
   - F8
   - F9
-  - {t: F10, h: RSHFT}
+  - {t: F10, h: LSHFT}
   - {t: '1', h: LCTRL}
   - '2'
   - '3'
@@ -489,7 +489,7 @@ layers:
   - {t: '&tC_int5', h: '14'}
   - {type: held}
   - '&sk_ctrl'
-  - RSHFT
+  - LSHFT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '12':
